@@ -1,0 +1,21 @@
+task_complexity,developer,estimated_time,actual_time,task_description
+5,john,8.0,10.5,Implement user authentication API with JWT tokens
+3,sarah,4.0,3.5,Fix bug in login form validation
+8,john,16.0,20.0,Refactor database connection pooling system
+2,mike,2.0,2.5,Update documentation for API endpoints
+6,sarah,10.0,12.0,Add pagination to product listing page
+4,john,6.0,5.5,Implement email notification service
+7,mike,12.0,14.5,Design and implement caching layer
+3,sarah,3.0,4.0,Fix CSS styling issues in dashboard
+9,john,20.0,25.0,Migrate legacy database to new schema
+1,mike,1.0,1.5,Update package dependencies
+5,sarah,7.0,8.5,Create REST API for user profile management
+4,john,5.0,6.0,Add unit tests for authentication module
+6,mike,9.0,10.0,Implement search functionality with filters
+2,sarah,2.5,2.0,Fix broken links in navigation menu
+8,john,15.0,18.0,Optimize database queries for performance
+3,mike,4.0,4.5,Add error handling to payment processing
+7,sarah,13.0,15.0,Implement real-time chat feature using WebSockets
+5,john,8.0,9.0,Build admin dashboard for user management
+4,sarah,6.0,7.0,Create data export functionality to CSV
+6,mike,10.0,11.5,Implement OAuth integration with Google

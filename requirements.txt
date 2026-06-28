@@ -1,0 +1,25 @@
+# Core ML dependencies
+scikit-learn>=1.3.0
+pandas>=2.0.0
+numpy>=1.24.0
+scipy==1.17.1
+threadpoolctl==3.6.0
+xgboost==3.2.0
+
+# Model serialization
+joblib>=1.3.0
+
+# Data validation
+pydantic>=2.0.0
+
+# LLM API
+anthropic>=0.18.0
+
+# Dense embeddings for the --embedding similarity matcher (local backend).
+# Pulls in torch; only needed when using `predict.py --match-json ... --embedding`.
+sentence-transformers>=2.2.0
+
+# Utilities
+python-dateutil>=2.8.0
+python-dotenv>=1.0.0
+tqdm>=4.65.0
